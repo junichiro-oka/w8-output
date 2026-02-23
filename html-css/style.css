@@ -1,0 +1,39 @@
+
+.grid-4x4, .grid-2x2, .grid-6x1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 0;
+    list-style: none;
+    margin: 10px auto;
+    border-bottom: 1px dashed #333;
+}
+
+.grid-4x4 li, .grid-2x2 li, .grid-6x1 li {
+    padding: 10px;
+    background-color: #6355e2;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+
+}
+
+.grid-4x4 li {
+    width: calc((100% - 10px * 3) / 4);
+}
+
+.grid-2x2 li {
+    width: calc((100% - 10px) / 2);
+}
+
+.grid-6x1 li {
+    width: calc((100% - 10px * 5) / 6);
+}
+
